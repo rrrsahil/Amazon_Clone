@@ -4,8 +4,8 @@ const PRODUCTS = [
         title: "Fresh Roasted Mixed Nuts (500g)",
         category: "home",
         categoryLabel: "Grocery & Gourmet",
-        price: 14.99,
-        mrp: 19.99,
+        price: 699,
+        mrp: 999,
         rating: 4.7,
         reviews: 1240,
         badge: "Best Seller",
@@ -18,11 +18,11 @@ const PRODUCTS = [
         title: "Mechanical RGB Gaming Keyboard",
         category: "gaming",
         categoryLabel: "Gaming Gear",
-        price: 79.99,
-        mrp: 109.99,
+        price: 4499,
+        mrp: 6499,
         rating: 4.8,
         reviews: 2890,
-        badge: "27% Off",
+        badge: "31% Off",
         badgeClass: "",
         image: "assets/images/products/keyboard.jpg",
         description: "Tactile mechanical switches with customizable per-key RGB backlighting, aircraft-grade aluminum frame, and detachable USB-C cable."
@@ -32,8 +32,8 @@ const PRODUCTS = [
         title: "AMOLED Fitness Smart Watch",
         category: "electronics",
         categoryLabel: "Wearable Tech",
-        price: 129.00,
-        mrp: 169.00,
+        price: 3999,
+        mrp: 5999,
         rating: 4.6,
         reviews: 1854,
         badge: "Top Rated",
@@ -46,11 +46,11 @@ const PRODUCTS = [
         title: "Classic Fleece Pullover Hoodie",
         category: "fashion",
         categoryLabel: "Men's & Women's Fashion",
-        price: 34.50,
-        mrp: 49.99,
+        price: 1499,
+        mrp: 2499,
         rating: 4.5,
         reviews: 960,
-        badge: "31% Off",
+        badge: "40% Off",
         badgeClass: "",
         image: "assets/images/products/hoodie.png",
         description: "Ultra-soft cotton-blend fleece hoodie with relaxed fit, kangaroo pocket, and ribbed cuffs for all-day comfort."
@@ -60,8 +60,8 @@ const PRODUCTS = [
         title: "Hydrating Daily Body Lotion",
         category: "home",
         categoryLabel: "Beauty & Personal Care",
-        price: 18.25,
-        mrp: 24.00,
+        price: 549,
+        mrp: 799,
         rating: 4.8,
         reviews: 3120,
         badge: "Best Seller",
@@ -74,8 +74,8 @@ const PRODUCTS = [
         title: "Pro Prime 50mm f/1.8 Camera Lens",
         category: "electronics",
         categoryLabel: "Camera & Optics",
-        price: 249.00,
-        mrp: 299.00,
+        price: 19990,
+        mrp: 24990,
         rating: 4.9,
         reviews: 742,
         badge: "Top Rated",
@@ -88,11 +88,11 @@ const PRODUCTS = [
         title: "Minimalist Travel Backpack",
         category: "fashion",
         categoryLabel: "Bags & Luggage",
-        price: 54.99,
-        mrp: 75.00,
+        price: 2299,
+        mrp: 3499,
         rating: 4.7,
         reviews: 1530,
-        badge: "27% Off",
+        badge: "34% Off",
         badgeClass: "",
         image: "assets/images/products/bag.png",
         description: "Water-resistant commuter backpack with padded 16-inch laptop sleeve, hidden anti-theft pocket, and ergonomic straps."
@@ -102,8 +102,8 @@ const PRODUCTS = [
         title: "Collectible Die-Cast Miniature",
         category: "home",
         categoryLabel: "Collectibles & Decor",
-        price: 29.99,
-        mrp: 39.99,
+        price: 1299,
+        mrp: 1799,
         rating: 4.6,
         reviews: 418,
         badge: "",
@@ -116,8 +116,8 @@ const PRODUCTS = [
         title: "Spatial Computing Vision Headset",
         category: "electronics",
         categoryLabel: "VR & Spatial Tech",
-        price: 899.00,
-        mrp: 999.00,
+        price: 74990,
+        mrp: 84990,
         rating: 4.8,
         reviews: 512,
         badge: "Featured",
@@ -130,11 +130,11 @@ const PRODUCTS = [
         title: "Digital FPV Smart Goggles",
         category: "electronics",
         categoryLabel: "Tech & Drones",
-        price: 199.00,
-        mrp: 249.00,
+        price: 14999,
+        mrp: 18999,
         rating: 4.5,
         reviews: 329,
-        badge: "20% Off",
+        badge: "21% Off",
         badgeClass: "",
         image: "assets/images/products/digital-goggles.jpg",
         description: "Low-latency HD digital transmission goggles with adjustable diopters and lightweight breathable face foam."
@@ -144,8 +144,8 @@ const PRODUCTS = [
         title: "Active Noise-Cancelling Earbuds",
         category: "electronics",
         categoryLabel: "Audio",
-        price: 89.99,
-        mrp: 129.99,
+        price: 4999,
+        mrp: 7999,
         rating: 4.7,
         reviews: 4210,
         badge: "Best Seller",
@@ -158,8 +158,8 @@ const PRODUCTS = [
         title: "Pro Max Flagship Smartphone",
         category: "electronics",
         categoryLabel: "Smartphones",
-        price: 999.00,
-        mrp: 1099.00,
+        price: 89999,
+        mrp: 99999,
         rating: 4.9,
         reviews: 5890,
         badge: "Top Rated",
@@ -172,11 +172,11 @@ const PRODUCTS = [
         title: "Pro Esports Gaming Accessory Kit",
         category: "gaming",
         categoryLabel: "Gaming Gear",
-        price: 64.99,
-        mrp: 89.99,
+        price: 3499,
+        mrp: 4999,
         rating: 4.6,
         reviews: 1120,
-        badge: "28% Off",
+        badge: "30% Off",
         badgeClass: "",
         image: "assets/images/products/gaming-accessories.jpg",
         description: "Complete competitive bundle with precision optical mouse, XL stitched desk mat, and braided cable bungee."
@@ -186,8 +186,8 @@ const PRODUCTS = [
         title: "Air-Cushion Running Sneakers",
         category: "fashion",
         categoryLabel: "Footwear",
-        price: 69.99,
-        mrp: 95.00,
+        price: 3299,
+        mrp: 4999,
         rating: 4.7,
         reviews: 2150,
         badge: "Best Seller",
@@ -200,11 +200,11 @@ const PRODUCTS = [
         title: "Studio Wireless Over-Ear Headset",
         category: "gaming",
         categoryLabel: "Audio & Gaming",
-        price: 119.00,
-        mrp: 149.00,
+        price: 6499,
+        mrp: 8999,
         rating: 4.8,
         reviews: 1780,
-        badge: "20% Off",
+        badge: "28% Off",
         badgeClass: "",
         image: "assets/images/products/headset.png",
         description: "50mm neodymium drivers, memory-foam ear cushions, and detachable noise-isolating boom microphone."
@@ -214,14 +214,70 @@ const PRODUCTS = [
         title: "Comfort-Sole Casual Sandals",
         category: "fashion",
         categoryLabel: "Footwear",
-        price: 27.99,
-        mrp: 39.99,
+        price: 1199,
+        mrp: 1999,
         rating: 4.5,
         reviews: 840,
-        badge: "30% Off",
+        badge: "40% Off",
         badgeClass: "",
         image: "assets/images/products/sandal.png",
         description: "Contoured arch-support footbed with adjustable straps and slip-resistant sole for effortless everyday wear."
+    },
+    {
+        id: 17,
+        title: "Ergonomic Wireless Gaming Mouse",
+        category: "gaming",
+        categoryLabel: "Gaming Gear",
+        price: 2499,
+        mrp: 3499,
+        rating: 4.7,
+        reviews: 1640,
+        badge: "Best Seller",
+        badgeClass: "best-seller",
+        image: "assets/images/products/wireless-mouse.jpg",
+        description: "Ultra-lightweight 26,000 DPI optical sensor wireless mouse with 80-hour battery life and low-latency 2.4GHz USB-C receiver."
+    },
+    {
+        id: 18,
+        title: "Portable Waterproof Bluetooth Speaker",
+        category: "electronics",
+        categoryLabel: "Audio",
+        price: 3799,
+        mrp: 5499,
+        rating: 4.8,
+        reviews: 2340,
+        badge: "31% Off",
+        badgeClass: "",
+        image: "assets/images/products/bluetooth-speaker.jpg",
+        description: "360-degree rich bass sound with IP67 waterproof woven fabric body, built-in mic, and 18-hour playtime."
+    },
+    {
+        id: 19,
+        title: "27-Inch 4K UHD Frameless Monitor",
+        category: "electronics",
+        categoryLabel: "Monitors & Displays",
+        price: 26999,
+        mrp: 34999,
+        rating: 4.9,
+        reviews: 980,
+        badge: "Top Rated",
+        badgeClass: "top-rated",
+        image: "assets/images/products/monitor-4k.jpg",
+        description: "IPS 4K UHD (3840x2160) display with 99% sRGB color accuracy, USB-C 65W power delivery, and ultra-thin bezels."
+    },
+    {
+        id: 20,
+        title: "Barista Espresso & Coffee Maker",
+        category: "home",
+        categoryLabel: "Home & Kitchen",
+        price: 8499,
+        mrp: 11999,
+        rating: 4.6,
+        reviews: 1415,
+        badge: "29% Off",
+        badgeClass: "",
+        image: "assets/images/products/coffee-maker.jpg",
+        description: "15-bar high-pressure stainless-steel espresso machine with milk frother wand and programmable brew control."
     }
 ];
 
@@ -285,6 +341,10 @@ let toastTimer = null;
 /* =========================================
    Helpers
    ========================================= */
+function formatINR(amount) {
+    return `₹${amount.toLocaleString("en-IN")}`;
+}
+
 function showToast(message) {
     toastEl.textContent = message;
     toastEl.classList.remove("hidden");
@@ -368,18 +428,18 @@ function renderProducts() {
                 <article class="product-card" data-id="${p.id}">
                     ${badgeHtml}
                     <div class="product-image-wrap" data-quick-view="${p.id}">
-                        <img src="${p.image}" alt="${p.title}" loading="lazy" decoding="async">
+                        <img src="${p.image}" alt="${p.title}" decoding="async">
                     </div>
                     <div class="product-meta">
                         <span class="product-category">${p.categoryLabel}</span>
                         <h3 class="product-title" data-quick-view="${p.id}">${p.title}</h3>
                         <div class="product-rating">
                             <span class="stars" aria-label="${p.rating} out of 5 stars">${renderStars(p.rating)}</span>
-                            <span class="rating-count">(${p.reviews.toLocaleString()})</span>
+                            <span class="rating-count">(${p.reviews.toLocaleString("en-IN")})</span>
                         </div>
                         <div class="product-price-row">
-                            <span class="product-price">$${p.price.toFixed(2)}</span>
-                            <span class="product-mrp">$${p.mrp.toFixed(2)}</span>
+                            <span class="product-price">${formatINR(p.price)}</span>
+                            <span class="product-mrp">${formatINR(p.mrp)}</span>
                             <span class="product-discount">-${discount}%</span>
                         </div>
                         <p class="prime-delivery"><i class="fa-solid fa-check" aria-hidden="true"></i> FREE Delivery</p>
@@ -494,7 +554,7 @@ function updateCartUI() {
 
     cartCountEl.textContent = totalCount;
     cartDrawerCountEl.textContent = totalCount;
-    cartSubtotalEl.textContent = `$${subtotal.toFixed(2)}`;
+    cartSubtotalEl.textContent = formatINR(subtotal);
 
     if (cart.length === 0) {
         cartItemsContainer.innerHTML = `
@@ -513,7 +573,7 @@ function updateCartUI() {
                 <img src="${item.image}" alt="${item.title}" class="cart-item-img">
                 <div class="cart-item-info">
                     <span class="cart-item-title">${item.title}</span>
-                    <span class="cart-item-price">$${(item.price * item.qty).toFixed(2)}</span>
+                    <span class="cart-item-price">${formatINR(item.price * item.qty)}</span>
                     <div class="cart-item-controls">
                         <button type="button" class="qty-btn" data-qty-dec="${item.id}" aria-label="Decrease quantity">-</button>
                         <span>${item.qty}</span>
@@ -550,9 +610,9 @@ function openQuickView(productId) {
     modalImg.alt = p.title;
     modalCategory.textContent = p.categoryLabel;
     modalTitle.textContent = p.title;
-    modalRating.innerHTML = `<span class="stars">${renderStars(p.rating)}</span> <span class="rating-count">${p.rating} (${p.reviews.toLocaleString()} reviews)</span>`;
-    modalPrice.textContent = `$${p.price.toFixed(2)}`;
-    modalMrp.textContent = `$${p.mrp.toFixed(2)}`;
+    modalRating.innerHTML = `<span class="stars">${renderStars(p.rating)}</span> <span class="rating-count">${p.rating} (${p.reviews.toLocaleString("en-IN")} reviews)</span>`;
+    modalPrice.textContent = formatINR(p.price);
+    modalMrp.textContent = formatINR(p.mrp);
     modalDiscount.textContent = `-${getDiscountPercent(p.price, p.mrp)}%`;
     modalDesc.textContent = p.description;
     quickViewModal.classList.remove("hidden");
@@ -670,6 +730,11 @@ document.addEventListener("keydown", (e) => {
         closeCart();
         closeQuickView();
     }
+});
+
+document.querySelector(".back-to-top")?.addEventListener("click", (e) => {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: "smooth" });
 });
 
 // Initial Render

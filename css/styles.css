@@ -1155,11 +1155,68 @@ button, input, select {
 }
 
 @media (max-width: 720px) {
+    .navbar {
+        padding: 8px 10px;
+        gap: 8px;
+    }
+
+    .nav-item {
+        padding: 4px 6px;
+    }
+
+    .nav-logo img {
+        height: 26px;
+    }
+
+    .location-btn {
+        display: none;
+    }
+
+    .account-option {
+        display: none;
+    }
+
+    .nav-search {
+        width: 100%;
+    }
+
+    .search-dropdown {
+        max-width: 68px;
+        padding: 0 6px;
+    }
+
+    .hero-carousel {
+        height: 270px;
+    }
+
+    .carousel-arrow {
+        width: 32px;
+        height: 46px;
+        font-size: 1rem;
+    }
+
+    .carousel-arrow.prev {
+        left: 6px;
+    }
+
+    .carousel-arrow.next {
+        right: 6px;
+    }
+
     .hero-overlay {
-        left: 16px;
-        right: 16px;
+        left: 44px;
+        right: 44px;
         max-width: none;
-        padding: 14px 16px;
+        padding: 12px 14px;
+    }
+
+    .hero-overlay h1 {
+        font-size: 1.15rem;
+    }
+
+    .hero-overlay p {
+        font-size: 0.78rem;
+        margin-bottom: 10px;
     }
 
     .modal-body {
@@ -1171,7 +1228,7 @@ button, input, select {
     }
 
     .products-grid {
-        grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+        grid-template-columns: repeat(auto-fill, minmax(165px, 1fr));
         gap: 12px;
     }
 
