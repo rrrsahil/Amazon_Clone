@@ -7,6 +7,7 @@ A responsive, modern **E-Commerce Web Application** inspired by Amazon featuring
 ## Table of Contents
 
 - [Overview](#overview)
+- [Live Demo](#live-demo)
 - [Screenshots](#screenshots)
 - [Features](#features)
 - [Product Categories](#product-categories)
@@ -24,6 +25,12 @@ A responsive, modern **E-Commerce Web Application** inspired by Amazon featuring
 **Amazon Clone** separates semantic markup (`index.html`), responsive design tokens and layout (`css/styles.css`), and interactive storefront logic (`js/app.js`) with organized media assets under `assets/images/`.
 
 Every product card uses uncropped studio framing (`object-fit: contain` inside a padded `#f7f8fa` container) so all 20 products are clearly visible across desktop, tablet, and mobile viewports, with instant client-side search, sorting, quick-view inspection, and cart management.
+
+---
+
+## Live Demo
+
+- **Live Link:** [Visit Amazon Clone Live](https://your-live-demo-link.com) <!-- Replace with your deployed URL -->
 
 ---
 
